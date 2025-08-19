@@ -12,11 +12,11 @@ For easy setup use the DragonOS distribution (https://sourceforge.net/projects/d
 ### Load a project file and generate python code
 
 Double clicking on of the supplied .grc file loads the file into GNU 
-radio. Choose 'Run->Generate' (or press F5) to generate a python file.
+radio. Choose 'Run->Generate' (or press F5) to generate a python file. The enclosed files assume a bladerf SDR. If you use something else you need to change the Device arguments of the osmocom Sink module.    
 
 ### Execute the generated python code
 
-Execute the generated python file by choosing 'Run->Execute' (or press F6). You can also start the generated python file from a command line. The transmission will not start until music is transfered into the FIFO strean,
+Execute the generated python file by choosing 'Run->Execute' (or press F6). You can also start the generated python file from a command line. The transmission will not start until music is transfered into the FIFO stream.
 
 ### Playing music
 The GNU radio files use a FIFO stream as audio source which needs to be created once with the following command:
